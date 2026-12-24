@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
-import { Activity, ArrowDown, ArrowLeftRight, CheckCircle2, ChevronDown, CircleHelp, Clock3, Copy, File, Folder, FolderOpen, HardDrive, History, Layers3, Play, Plus, RefreshCw, Settings2, ShieldCheck, Sparkles, Trash2, X } from "lucide-react";
+import { ArrowLeftRight, CheckCircle2, ChevronDown, CircleHelp, Clock3, Copy, File, Folder, FolderOpen, HardDrive, History, Layers3, Play, Plus, RefreshCw, ShieldCheck, Sparkles, Trash2, X } from "lucide-react";
 import type { LogEntry, PreviewItem, SyncProfile, SyncResult } from "./types";
 
 const emptyProfile = (): SyncProfile => ({ id: crypto.randomUUID(), name: "Project Baru", source: "", destination: "", exclusions: ["node_modules", ".git", "vendor", ".next"] });
