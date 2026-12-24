@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Folder Sync Pro",
+  "version": "0.1.0",
+  "identifier": "com.ezytekno.foldersyncpro",
+  "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
+  "app": { "windows": [{ "title": "Folder Sync Pro", "width": 1180, "height": 850, "minWidth": 780, "minHeight": 650, "center": true }], "security": { "csp": null } },
+  "bundle": { "active": true, "targets": ["nsis", "msi"], "shortDescription": "Aman dan sederhana untuk sinkronisasi folder", "category": "Utility" }
+}
